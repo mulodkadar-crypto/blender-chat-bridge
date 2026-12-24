@@ -1,9 +1,12 @@
 {
   "job_id": "002",
-  "status": "queued",
+  "status": "completed",
   "operation": "create_cube",
   "parameters": {
     "name": "Automatic_Cube"
   },
-  "result": null
+  "result": {
+    "Automatic_Cube.blend": "https://raw.githubusercontent.com/mulodkadar-crypto/blender-chat-bridge/main/outputs/002/Automatic_Cube.blend",
+    "Automatic_Cube.glb": "https://raw.githubusercontent.com/mulodkadar-crypto/blender-chat-bridge/main/outputs/002/Automatic_Cube.glb"
+  }
 }
