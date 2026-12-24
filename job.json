@@ -1,9 +1,9 @@
 {
-  "job_id": "001",
+  "job_id": "002",
   "status": "queued",
   "operation": "create_cube",
   "parameters": {
-    "name": "ChatGPT_Cube"
+    "name": "Automatic_Cube"
   },
   "result": null
 }
