@@ -1,7 +1,9 @@
 {
-  "job_id": "initial",
-  "status": "idle",
-  "operation": "none",
-  "parameters": {},
+  "job_id": "001",
+  "status": "queued",
+  "operation": "create_cube",
+  "parameters": {
+    "name": "ChatGPT_Cube"
+  },
   "result": null
 }
